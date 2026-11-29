@@ -1,11 +1,19 @@
 ## Wallpaper
+2026-11-27 08:02:13 | [po5vgm download 4k](https://wallhaven.cc/w/po5vgm) | [thumbs](https://th.wallhaven.cc/small/po/po5vgm.jpg)
+
 2026-11-27 04:06:43 | [rqw5pm download 4k](https://wallhaven.cc/w/rqw5pm) | [thumbs](https://th.wallhaven.cc/small/rq/rqw5pm.jpg)
+
+2026-11-26 19:06:22 | [3qgyqv download 4k](https://wallhaven.cc/w/3qgyqv) | [thumbs](https://th.wallhaven.cc/small/3q/3qgyqv.jpg)
 
 2026-11-26 17:41:53 | [1qlwqg download 4k](https://wallhaven.cc/w/1qlwqg) | [thumbs](https://th.wallhaven.cc/small/1q/1qlwqg.jpg)
 
 2026-11-25 22:02:18 | [xewwxl download 4k](https://wallhaven.cc/w/xewwxl) | [thumbs](https://th.wallhaven.cc/small/xe/xewwxl.jpg)
 
 2026-11-25 21:56:24 | [5y6628 download 4k](https://wallhaven.cc/w/5y6628) | [thumbs](https://th.wallhaven.cc/small/5y/5y6628.jpg)
+
+2026-11-25 20:25:43 | [9oeeqd download 4k](https://wallhaven.cc/w/9oeeqd) | [thumbs](https://th.wallhaven.cc/small/9o/9oeeqd.jpg)
+
+2026-11-25 20:25:43 | [k8rry7 download 4k](https://wallhaven.cc/w/k8rry7) | [thumbs](https://th.wallhaven.cc/small/k8/k8rry7.jpg)
 
 2026-11-25 18:33:18 | [6l7786 download 4k](https://wallhaven.cc/w/6l7786) | [thumbs](https://th.wallhaven.cc/small/6l/6l7786.jpg)
 
@@ -21,6 +29,8 @@
 
 2026-11-25 00:39:31 | [21jjjg download 4k](https://wallhaven.cc/w/21jjjg) | [thumbs](https://th.wallhaven.cc/small/21/21jjjg.jpg)
 
+2026-11-24 23:56:53 | [w5ww3p download 4k](https://wallhaven.cc/w/w5ww3p) | [thumbs](https://th.wallhaven.cc/small/w5/w5ww3p.jpg)
+
 2026-11-24 21:32:33 | [3qgg29 download 4k](https://wallhaven.cc/w/3qgg29) | [thumbs](https://th.wallhaven.cc/small/3q/3qgg29.jpg)
 
 2026-11-24 14:42:38 | [qr55lq download 4k](https://wallhaven.cc/w/qr55lq) | [thumbs](https://th.wallhaven.cc/small/qr/qr55lq.jpg)
@@ -28,6 +38,8 @@
 2026-11-24 09:26:28 | [vp33y8 download 4k](https://wallhaven.cc/w/vp33y8) | [thumbs](https://th.wallhaven.cc/small/vp/vp33y8.jpg)
 
 2026-11-24 09:24:27 | [9oee8w download 4k](https://wallhaven.cc/w/9oee8w) | [thumbs](https://th.wallhaven.cc/small/9o/9oee8w.jpg)
+
+2026-11-24 09:19:16 | [zp22ov download 4k](https://wallhaven.cc/w/zp22ov) | [thumbs](https://th.wallhaven.cc/small/zp/zp22ov.jpg)
 
 2026-11-24 08:33:51 | [yqwwg7 download 4k](https://wallhaven.cc/w/yqwwg7) | [thumbs](https://th.wallhaven.cc/small/yq/yqwwg7.jpg)
 
@@ -42,6 +54,8 @@
 2026-11-23 17:50:09 | [w5wwox download 4k](https://wallhaven.cc/w/w5wwox) | [thumbs](https://th.wallhaven.cc/small/w5/w5wwox.jpg)
 
 2026-11-23 13:50:12 | [21j6r6 download 4k](https://wallhaven.cc/w/21j6r6) | [thumbs](https://th.wallhaven.cc/small/21/21j6r6.jpg)
+
+2026-11-23 12:09:32 | [jerl2p download 4k](https://wallhaven.cc/w/jerl2p) | [thumbs](https://th.wallhaven.cc/small/je/jerl2p.jpg)
 
 2026-11-23 08:53:38 | [6l7er6 download 4k](https://wallhaven.cc/w/6l7er6) | [thumbs](https://th.wallhaven.cc/small/6l/6l7er6.jpg)
 
@@ -81,9 +95,13 @@
 
 2026-11-19 08:26:05 | [gwvdz3 download 4k](https://wallhaven.cc/w/gwvdz3) | [thumbs](https://th.wallhaven.cc/small/gw/gwvdz3.jpg)
 
+2026-11-19 00:13:17 | [e8r6lk download 4k](https://wallhaven.cc/w/e8r6lk) | [thumbs](https://th.wallhaven.cc/small/e8/e8r6lk.jpg)
+
 2026-11-18 23:51:29 | [7jme7v download 4k](https://wallhaven.cc/w/7jme7v) | [thumbs](https://th.wallhaven.cc/small/7j/7jme7v.jpg)
 
 2026-11-18 22:51:37 | [jery7q download 4k](https://wallhaven.cc/w/jery7q) | [thumbs](https://th.wallhaven.cc/small/je/jery7q.jpg)
+
+2026-11-18 21:21:15 | [d82oy3 download 4k](https://wallhaven.cc/w/d82oy3) | [thumbs](https://th.wallhaven.cc/small/d8/d82oy3.jpg)
 
 2026-11-18 09:59:16 | [w5wdvq download 4k](https://wallhaven.cc/w/w5wdvq) | [thumbs](https://th.wallhaven.cc/small/w5/w5wdvq.jpg)
 
@@ -116,6 +134,8 @@
 2026-11-15 01:46:17 | [7jmrg3 download 4k](https://wallhaven.cc/w/7jmrg3) | [thumbs](https://th.wallhaven.cc/small/7j/7jmrg3.jpg)
 
 2026-11-15 01:32:11 | [gwv933 download 4k](https://wallhaven.cc/w/gwv933) | [thumbs](https://th.wallhaven.cc/small/gw/gwv933.jpg)
+
+2026-11-14 21:43:10 | [7jmwy3 download 4k](https://wallhaven.cc/w/7jmwy3) | [thumbs](https://th.wallhaven.cc/small/7j/7jmwy3.jpg)
 
 2026-11-14 21:43:10 | [gwv9r3 download 4k](https://wallhaven.cc/w/gwv9r3) | [thumbs](https://th.wallhaven.cc/small/gw/gwv9r3.jpg)
 
@@ -199,6 +219,8 @@
 
 2026-11-11 16:15:17 | [xew7do download 4k](https://wallhaven.cc/w/xew7do) | [thumbs](https://th.wallhaven.cc/small/xe/xew7do.jpg)
 
+2026-11-11 15:07:10 | [1qldr9 download 4k](https://wallhaven.cc/w/1qldr9) | [thumbs](https://th.wallhaven.cc/small/1q/1qldr9.jpg)
+
 2026-11-11 13:26:46 | [d82kwg download 4k](https://wallhaven.cc/w/d82kwg) | [thumbs](https://th.wallhaven.cc/small/d8/d82kwg.jpg)
 
 2026-11-11 13:05:09 | [k8r1km download 4k](https://wallhaven.cc/w/k8r1km) | [thumbs](https://th.wallhaven.cc/small/k8/k8r1km.jpg)
@@ -212,6 +234,8 @@
 2026-11-11 02:41:59 | [6l75lw download 4k](https://wallhaven.cc/w/6l75lw) | [thumbs](https://th.wallhaven.cc/small/6l/6l75lw.jpg)
 
 2026-11-10 14:47:59 | [gwv537 download 4k](https://wallhaven.cc/w/gwv537) | [thumbs](https://th.wallhaven.cc/small/gw/gwv537.jpg)
+
+2026-11-10 14:47:59 | [lyrzeq download 4k](https://wallhaven.cc/w/lyrzeq) | [thumbs](https://th.wallhaven.cc/small/ly/lyrzeq.jpg)
 
 2026-11-10 14:47:59 | [ogwyk5 download 4k](https://wallhaven.cc/w/ogwyk5) | [thumbs](https://th.wallhaven.cc/small/og/ogwyk5.jpg)
 
@@ -252,6 +276,8 @@
 2026-11-09 18:23:39 | [zp2z3g download 4k](https://wallhaven.cc/w/zp2z3g) | [thumbs](https://th.wallhaven.cc/small/zp/zp2z3g.jpg)
 
 2026-11-09 18:22:31 | [8gpep2 download 4k](https://wallhaven.cc/w/8gpep2) | [thumbs](https://th.wallhaven.cc/small/8g/8gpep2.jpg)
+
+2026-11-09 18:20:42 | [xewzwv download 4k](https://wallhaven.cc/w/xewzwv) | [thumbs](https://th.wallhaven.cc/small/xe/xewzwv.jpg)
 
 2026-11-09 17:54:06 | [7jm9mv download 4k](https://wallhaven.cc/w/7jm9mv) | [thumbs](https://th.wallhaven.cc/small/7j/7jm9mv.jpg)
 
@@ -364,6 +390,8 @@
 2026-11-05 13:44:36 | [rqwr8w download 4k](https://wallhaven.cc/w/rqwr8w) | [thumbs](https://th.wallhaven.cc/small/rq/rqwr8w.jpg)
 
 2026-11-05 13:44:35 | [9oed1k download 4k](https://wallhaven.cc/w/9oed1k) | [thumbs](https://th.wallhaven.cc/small/9o/9oed1k.jpg)
+
+2026-11-05 13:38:12 | [8gp5qk download 4k](https://wallhaven.cc/w/8gp5qk) | [thumbs](https://th.wallhaven.cc/small/8g/8gp5qk.jpg)
 
 2026-11-05 13:38:12 | [xew6rz download 4k](https://wallhaven.cc/w/xew6rz) | [thumbs](https://th.wallhaven.cc/small/xe/xew6rz.jpg)
 
@@ -586,6 +614,8 @@
 2026-10-29 12:09:48 | [qr5dgd download 4k](https://wallhaven.cc/w/qr5dgd) | [thumbs](https://th.wallhaven.cc/small/qr/qr5dgd.jpg)
 
 2026-10-29 12:09:48 | [xew17v download 4k](https://wallhaven.cc/w/xew17v) | [thumbs](https://th.wallhaven.cc/small/xe/xew17v.jpg)
+
+2026-10-29 12:09:48 | [zp2xog download 4k](https://wallhaven.cc/w/zp2xog) | [thumbs](https://th.wallhaven.cc/small/zp/zp2xog.jpg)
 
 2026-10-29 10:02:41 | [gwvj5l download 4k](https://wallhaven.cc/w/gwvj5l) | [thumbs](https://th.wallhaven.cc/small/gw/gwvj5l.jpg)
 
